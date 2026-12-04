@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>EDIT YOUR POST</h1>
+
+        <h3>@<%= post.username %></h3>
+
+        <form
+            action="/posts/<%= post.id %>"
+            method="POST"
+        >
+
+            <label>Update Content</label>
+
+            <textarea
+                name="content"
+                required
+            ><%= post.content %></textarea>
+
+            <button type="submit">
+                SAVE CHANGES
+            </button>
+
+        </form>
+
+        <a href="/posts/<%= post.id %>">
+            Cancel
+        </a>
+
+    </div>
+
+</body>
+</html>

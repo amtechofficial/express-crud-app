@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Details</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>POST DETAILS</h1>
+
+        <div class="post">
+
+            <h2>@<%= post.username %></h2>
+
+            <p><%= post.content %></p>
+
+            <small>POST ID: <%= post.id %></small>
+
+        </div>
+
+        <div class="actions">
+
+            <a class="btn" href="/posts/<%= post.id %>/edit">
+                EDIT POST
+            </a>
+
+            <form
+                action="/posts/<%= post.id %>/delete"
+                method="POST"
+            >
+                <button class="delete-btn" type="submit">
+                    DELETE POST
+                </button>
+            </form>
+
+        </div>
+
+        <a href="/posts">← Back to Posts</a>
+
+    </div>
+
+</body>
+</html>
